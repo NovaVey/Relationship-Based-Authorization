@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@authzed/authzed-node": "^1.6.1",
-    "@openfga/sdk": "^0.9.7",
+    "@openfga/sdk": "^0.9.8",
     "@openfga/syntax-transformer": "^0.2.2"
   },
   "devDependencies": {
